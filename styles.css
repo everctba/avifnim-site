@@ -611,6 +611,12 @@ summary:focus-visible {
    animation: nokiaFlutua 9s ease-in-out infinite;
 }
 
+@media (max-width: 1040px) {
+   .fundodegrade {
+      display: none;
+   }
+}
+
 @keyframes nokiaFlutua {
 
    0%,
