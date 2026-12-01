@@ -1730,6 +1730,7 @@ details p {
    flex-direction: column;
    gap: 10px;
    height: 100%;
+   min-width: 0;
    padding: 28px;
    background: var(--surface);
    border: 1px solid var(--border);
@@ -1860,7 +1861,7 @@ details p {
 
 @media (max-width: 1040px) {
    .price-grid {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
    }
 }
 
@@ -1868,10 +1869,48 @@ details p {
    .price-notes {
       grid-template-columns: 1fr;
    }
+
+   .price-grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 14px;
+   }
+
+   .price-card {
+      padding: 22px;
+      min-width: 0;
+   }
+
+   .price {
+      flex-wrap: wrap;
+      row-gap: 2px;
+   }
+
+   .price strong {
+      font-size: clamp(38px, 12vw, 56px);
+   }
+
+   .price .currency {
+      font-size: 16px;
+   }
+
+   .price .period {
+      font-size: 12px;
+   }
+
+   .price-description,
+   .includes li {
+      overflow-wrap: anywhere;
+   }
+
+   .price-description code {
+      overflow-wrap: anywhere;
+      word-break: break-word;
+   }
 }
 
 .price {
    display: flex;
+   flex-wrap: wrap;
    align-items: baseline;
    gap: 6px;
    margin: 4px 0;
