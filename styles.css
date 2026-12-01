@@ -1917,6 +1917,29 @@ details p {
    margin-top: 6px;
 }
 
+/* Botão de loja ainda não disponível */
+.price-btn:disabled,
+.price-btn.is-disabled {
+   background: var(--surface-2);
+   color: var(--muted-2);
+   border-color: var(--border-strong);
+   box-shadow: none;
+   cursor: not-allowed;
+   opacity: 1;
+   transform: none;
+}
+
+.price-btn:disabled:hover,
+.price-btn.is-disabled:hover {
+   background: var(--surface-2);
+   box-shadow: none;
+}
+
+.price-btn:disabled::before,
+.price-btn.is-disabled::before {
+   display: none;
+}
+
 .includes {
    list-style: none;
    padding: 16px 0 0;
