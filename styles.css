@@ -807,6 +807,41 @@ summary:focus-visible {
 
 }
 
+.card-feature {
+   grid-column: 1 / -1;
+   display: flex;
+   align-items: center;
+   gap: 20px;
+   border-color: var(--primary-line);
+}
+
+.card-feature:hover {
+   border-color: var(--primary);
+}
+
+.card-feature .card-icon {
+   flex: 0 0 auto;
+   margin-bottom: 0;
+}
+
+.card-feature-body {
+   min-width: 0;
+}
+
+.card-feature h3 {
+   margin: 0 0 6px;
+}
+
+.card-feature-badge {
+   display: inline-block;
+   margin-bottom: 6px;
+   font-family: var(--mono);
+   font-size: 10px;
+   letter-spacing: 0.14em;
+   text-transform: uppercase;
+   color: #8fb6ff;
+}
+
 /* Passos */
 .steps {
    display: grid;
