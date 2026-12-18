@@ -2247,6 +2247,10 @@ details p {
 }
 
 .os-banner-inner {
+   outline-color: #7c89ff24;
+   outline-width: 1px;
+   outline-style: solid;
+   outline-offset: -1px;
    display: flex;
    align-items: center;
    justify-content: space-between;
